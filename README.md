@@ -8,6 +8,7 @@ An interactive Power BI dashboard that analyzes customer shopping behavior acros
 Dashboard Preview
 
 📌 Table of Contents
+
 Project Overview
 Business Questions
 Dataset
@@ -18,6 +19,7 @@ Tools & Skills
 How to Use
 Repository Structure
 Author
+
 🎯 Project Overview
 
 Retail teams often have transaction data but no quick way to see what drives revenue. This project turns a raw customer shopping dataset into a single-page, filterable dashboard that answers common questions around customer segments, product categories, and purchasing patterns.
@@ -26,11 +28,17 @@ Objective: Provide a clear view of customer demographics, category performance, 
 
 ❓ Business Questions
 How many customers do we have, and what is the average purchase value and review rating?
+
 Which product categories generate the most revenue and the most purchases?
+
 Which age groups contribute the most revenue, and which are the largest customer segments?
+
 What share of customers are subscribed, and do subscribers behave differently?
+
 Do gender and shipping type affect spending?
+
 📂 Dataset
+
 File: customer_shopping_behavior.csv
 Size: 3,900 rows × 18 columns
 Grain: One row per customer purchase
@@ -80,11 +88,13 @@ Outerwear is the smallest category: about $18.5K in revenue from 324 purchases.
 Subscriptions are low: only 27% of customers (1,053) are subscribed, while 73% (2,847) are not.
 Spending is similar across age groups: the 50–59 group has the highest revenue (about $50.2K) and the most customers (836), while under-20s are a very small segment (150 customers, about $9.1K).
 Average order value is stable: it stays close to $60 across subscription status, gender, and shipping type, so growth is more likely to come from volume than from order size.
+
 💡 Recommendations
 Promote Accessories and Footwear alongside Clothing to grow cross-category sales.
 Launch targeted subscription offers, since 73% of customers are not yet subscribed.
 Run campaigns for the under-20 and 60+ segments to broaden the customer base.
 Focus on purchase frequency and retention, since order value is consistent across segments.
+
 🛠️ Tools & Skills
 Power BI Desktop: data modeling, DAX measures, interactive visuals
 Power Query: data cleaning and transformation (age grouping, null handling)
