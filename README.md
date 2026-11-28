@@ -1,4 +1,4 @@
-🛍️ Customer Shopping Behavior Dashboard (Power BI)
+🛍️ Customer Shopping Behavior Dashboard
 
 An interactive Power BI dashboard that analyzes customer shopping behavior across 3,900 transactions, helping a retail business understand who buys, what they buy, and how much they spend.
 
